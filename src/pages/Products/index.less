@@ -1,0 +1,135 @@
+.products-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  #BackLink {
+    margin-bottom: 20px;
+    
+    a {
+      color: #1890ff;
+      text-decoration: none;
+      
+      &:hover {
+        color: #40a9ff;
+      }
+    }
+  }
+
+  #Catalog {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+  }
+}
+
+.product-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fff;
+  padding-top: 60px; // 为固定定位的 Header 留出空间
+
+  // 分类导航
+  .category-links {
+    background-color: #ccc;
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid #666;
+
+    a {
+      color: #000;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: bold;
+      &:hover {
+        color: #333;
+      }
+    }
+
+    span {
+      color: #666;
+      margin: 0 10px;
+    }
+  }
+
+  // 返回链接
+  .back-link {
+    padding: 10px 20px;
+    background-color: #f5f5f5;
+    border-bottom: 1px solid #ddd;
+
+    a {
+      color: #0066cc;
+      text-decoration: none;
+      font-size: 14px;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  // 产品列表
+  .product-list {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+
+    .banner {
+      margin-bottom: 20px;
+      text-align: center;
+
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      h2 {
+        margin: 10px 0;
+        color: #333;
+        font-size: 24px;
+      }
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+
+      th, td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+      }
+
+      th {
+        background-color: #f5f5f5;
+        font-weight: bold;
+        color: #333;
+      }
+
+      td {
+        color: #666;
+
+        a {
+          color: #0066cc;
+          text-decoration: none;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+
+      tr:hover {
+        background-color: #f9f9f9;
+      }
+    }
+  }
+} 

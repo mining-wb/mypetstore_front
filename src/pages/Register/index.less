@@ -1,0 +1,80 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+  padding: 20px;
+
+  .register-box {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    .logo-wrapper {
+      text-align: center;
+      margin-bottom: 30px;
+
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        color: #333;
+
+        img {
+          height: 40px;
+          margin-right: 10px;
+        }
+
+        span {
+          font-size: 20px;
+          font-weight: bold;
+          color: #4CAF50;
+        }
+      }
+    }
+
+    .register-form-container {
+      h2 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #333;
+      }
+
+      .register-form {
+        .ant-form-item {
+          margin-bottom: 24px;
+        }
+
+        .ant-input-affix-wrapper {
+          border-radius: 4px;
+        }
+
+        .ant-btn {
+          height: 40px;
+          border-radius: 4px;
+          font-size: 16px;
+        }
+      }
+
+      .login-link {
+        text-align: center;
+        margin-top: 16px;
+        color: #666;
+
+        a {
+          color: #4CAF50;
+          margin-left: 4px;
+
+          &:hover {
+            color: #45a049;
+          }
+        }
+      }
+    }
+  }
+} 

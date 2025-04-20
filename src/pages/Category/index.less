@@ -1,0 +1,75 @@
+.category-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fff;
+  padding-top: 60px; // 为固定定位的 Header 留出空间
+
+  // 分类导航
+  .category-links {
+    background-color: #ccc;
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #666;
+
+    a {
+      color: #000;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: bold;
+      &:hover {
+        color: #333;
+      }
+    }
+
+    span {
+      color: #666;
+      margin: 0 10px;
+    }
+  }
+
+  // 分类列表
+  .category-list {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+
+    .category-item {
+      background: #fff;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        margin: 0 0 10px;
+        color: #333;
+        font-size: 18px;
+      }
+
+      p {
+        margin: 0 0 15px;
+        color: #666;
+        font-size: 14px;
+      }
+
+      a {
+        display: inline-block;
+        padding: 8px 16px;
+        background: #54c07a;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+        font-size: 14px;
+
+        &:hover {
+          background: #45a868;
+        }
+      }
+    }
+  }
+} 
